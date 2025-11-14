@@ -1,0 +1,5 @@
+
+{
+  "name": "Math Sprint Telegram Game",
+  "description": "A mini-app for Telegram where users solve math problems (addition and subtraction) against the clock to earn coins and climb the leaderboard. The game features a 15-second timer per problem and three lives."
+}
